@@ -27,7 +27,7 @@ warnings.filterwarnings("ignore")
 # DATA LOADING AND PREPROCESSING
 # ---------------------------------------------------------------
 
-df = pd.read_excel("silkma_dataset/SilkMA_02_Raw_Literature.xlsx")
+df = pd.read_excel("silkma_dataset/SilkMA_04_Protocol_Adjusted.xlsx")
 
 # Remove rows with missing target values
 df = df.dropna(subset=["DoM"]).reset_index(drop=True)
